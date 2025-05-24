@@ -18,6 +18,7 @@ import ViewDetails from './components/ViewDetails.jsx';
 import UpdatePlant from './components/UpdatePlant.jsx';
 import PrivateRoute from './Routes/PrivateRoute.jsx';
 import AllPlants from './components/AllPlants.jsx';
+import ErrorPath from './ErrorPath.jsx';
 
 const router = createBrowserRouter([
   {
@@ -55,6 +56,10 @@ const router = createBrowserRouter([
         path:'update/:id',
         loader:({params})=> fetch(`http://localhost:5000/plants/${params.id}`),
         Component:UpdatePlant
+      },
+      {
+        path:'*',
+      element:<ErrorPath></ErrorPath>
       }
        
     ]

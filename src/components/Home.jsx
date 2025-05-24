@@ -182,7 +182,42 @@ const Home = () => {
         
       </Swiper>
      
-     
+      <h1 className='text-center rubik-dirt text-4xl text-emerald-900 text-shadow-2xs text-shadow-black shadow-2xl p-3 shadow-amber-50'>FAQ SECTION</h1>
+        <div className='mx-11 my-11 md:grid md:grid-cols-3 flex  flex-col-reverse   grid-rows-3 gap-5 items-center'>
+          
+          <div className="join join-vertical bg-base-100 md:col-span-2 p-6 rounded-2xl ">
+            <div className="collapse collapse-arrow join-item border-base-300 border">
+              <input type="radio" name="my-accordion-4" defaultChecked />
+            <div className="collapse-title font-semibold">How do I create an account?</div>
+                <div className="collapse-content text-sm">Click the "Log in" button in the top right corner and at the bottom of that page you will find link for registration , follow the registration process.</div>
+                </div>
+            <div className="collapse collapse-arrow join-item border-base-300 border">
+              <input type="radio" name="my-accordion-4" />
+            <div className="collapse-title font-semibold">I forgot my password. What should I do?</div>
+              <div className="collapse-content text-sm">Click on "Forgot Password" on the login page and follow the instructions sent to your email.</div>
+              </div>
+             <div className="collapse collapse-arrow join-item border-base-300 border">
+              <input type="radio" name="my-accordion-4" />
+            <div className="collapse-title font-semibold"> I can't find a specific app I'm looking for. What should I do?</div>
+              <div className="collapse-content text-sm">Browse through the categories like Education, Coding, or Health to explore the available apps. If the app isn’t listed, it may not be added yet.</div>
+              </div>
+             <div className="collapse collapse-arrow join-item border-base-300 border">
+              <input type="radio" name="my-accordion-4" />
+            <div className="collapse-title font-semibold">I How can I add an plant from your website?</div>
+              <div className="collapse-content text-sm">Click on the add plant section if you are not login then login . then you can add your plant</div>
+              </div>
+              
+            <div className="collapse collapse-arrow join-item border-base-300 border">
+               <input type="radio" name="my-accordion-4" />
+            <div className="collapse-title font-semibold">How do I update my profile information?</div>
+                <div className="collapse-content text-sm">Go to "Profile" update your name and photo and click on save .</div>
+                </div>
+            </div>
+          <div>
+            <img className='mx-auto lg:h-96 rounded-2xl' src="https://i.ibb.co/W4pdGvq0/Screenshot-2025-05-14-203028.png" alt="" />
+          </div>
+        </div>
+        
      
      
       
