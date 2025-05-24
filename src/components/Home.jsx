@@ -141,13 +141,51 @@ const Home = () => {
             </div>)
            }          
       </div>
-      <div className='w-2/5 border-2'>
-        <img className=' shadow-2xl ' src="https://i.ibb.co/nMQscVT5/Screenshot-2025-05-21-191004.png" alt="" />
-        <div className=' p-8 text-center'>
-          <h1 className='text-2xl font-bold my-3 '>Mind the Watering</h1>
+     
+     
+     
+     
+      <Swiper
+        effect={'cards'}
+        grabCursor={true}
+        modules={[EffectCards]}
+        className="mySwiper overflow-hidden"
+      >
+        <SwiperSlide><div className=''>
+        <img className='  shadow-2xl ' src="https://i.ibb.co/nMQscVT5/Screenshot-2025-05-21-191004.png" alt="" />
+        <div className='text-center'>
+         
           <p className='text-[15px] font-semibold '>Water only when the topsoil is dry—too much water can lead to root rot, while too little may stunt growth.</p>
         </div>
-      </div>
+      </div></SwiperSlide>
+        <SwiperSlide><div className=''>
+        <img className=' shadow-2xl ' src="https://i.ibb.co/nMQscVT5/Screenshot-2025-05-21-191004.png" alt="" />
+        <div className='  text-center'>
+        
+          <p className='text-[15px] font-semibold '>Place your plant where it gets the right amount of light—some need sun, others prefer shade.</p>
+        </div>
+      </div></SwiperSlide>
+        <SwiperSlide><div className=''>
+        <img className=' shadow-2xl ' src="https://i.ibb.co/nMQscVT5/Screenshot-2025-05-21-191004.png" alt="" />
+        <div className='  text-center'>
+          
+          <p className='text-[15px] font-semibold '>Wipe dust off the leaves often to help the plant breathe and absorb light better, while reducing pests.</p>
+        </div>
+      </div></SwiperSlide>
+        <SwiperSlide><div className=''>
+        <img className=' shadow-2xl ' src="https://i.ibb.co/nMQscVT5/Screenshot-2025-05-21-191004.png" alt="" />
+        <div className='  text-center'>
+         
+          <p className='text-[15px] font-semibold '>Use a pot with good drainage and repot when roots outgrow it to give your plant more space and fresh soil.</p>
+        </div>
+      </div></SwiperSlide>
+        
+      </Swiper>
+     
+     
+     
+     
+      
    </div>
      
         
