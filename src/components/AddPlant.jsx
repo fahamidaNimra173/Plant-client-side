@@ -39,9 +39,9 @@ const AddPlant = () => {
                  <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Plant Photo URL</label><br/>
                  <input type="text" className="input text-gray-700 mb-2 bg-white" name='photo' placeholder="Photo" /><br/>
                  <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Plant Name</label><br/>
-                 <input type="text" className="input text-gray-700 mb-2 " name='PlantName' autoComplete="off" placeholder="Name" /><br/>
+                 <input type="text" className="input text-gray-700 mb-2 bg-white "  name='PlantName' autoComplete="off" placeholder="Name" /><br/>
                  <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Category of your Plant</label><br/>
-                 <select defaultValue="Pick a category" name='category' className="select select-success text-blue-900 text-21px] font-bold">
+                 <select defaultValue="Pick a category" name='category' className="select bg-white select-success text-blue-900 text-21px] font-bold">
                      <option disabled={true}>Select a Category</option>
                      <option>Vegetables</option>
                      <option>Herbs</option>
