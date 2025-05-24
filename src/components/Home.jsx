@@ -2,11 +2,13 @@ import React, { useEffect, useState } from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/effect-fade';
+import 'swiper/css/effect-cards';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import { EffectFade, Navigation, Pagination } from 'swiper/modules';
 import '../App.css'
 import { useLoaderData, useNavigate } from 'react-router';
+import { EffectCards } from 'swiper/modules';
 const Home = () => {
 
     const plantsData=useLoaderData()
