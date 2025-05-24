@@ -139,7 +139,13 @@ const Home = () => {
             </div>)
            }          
       </div>
-      
+      <div className='w-2/5 border-2'>
+        <img className=' shadow-2xl ' src="https://i.ibb.co/nMQscVT5/Screenshot-2025-05-21-191004.png" alt="" />
+        <div className=' p-8 text-center'>
+          <h1 className='text-2xl font-bold my-3 '>Mind the Watering</h1>
+          <p className='text-[15px] font-semibold '>Water only when the topsoil is dry—too much water can lead to root rot, while too little may stunt growth.</p>
+        </div>
+      </div>
    </div>
      
         
