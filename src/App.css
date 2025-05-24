@@ -1,0 +1,82 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Doodle+Shadow&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Slackey&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chicle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Eczar:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Moonrocks&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap');
+@import "tailwindcss";
+@plugin "daisyui" {
+    themes: all;
+  }
+
+  .lobster {
+    font-family: "Lobster", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+  }
+  .rubik-dirt {
+    font-family: "Rubik Dirt", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  .slackey {
+    font-family: "Slackey", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+ 
+  .chicle {
+    font-family: "Chicle", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+ 
+  .eczar{
+    font-family: "Eczar", serif;
+   
+    font-style: normal;
+  }
+  
+  .overpass{
+    font-family: "Overpass", sans-serif;
+   
+    
+    font-style: normal;
+  }
+  
+  .rubik-doodle-shadow-regular {
+    font-family: 'Rubik Doodle Shadow', cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+ 
+  .rubik-moonrocks {
+    font-family: "Rubik Moonrocks", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  .active{
+    text-decoration: wavy;
+    text-shadow: 2;
+   
+    
+    
+    color: brown;
+    font-weight: 700;
+  }
+ 
+  
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  background-position: center;
+  background-size: cover;
+}

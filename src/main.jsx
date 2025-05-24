@@ -1,0 +1,71 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
+import {
+  createBrowserRouter,
+  RouterProvider,
+} from "react-router";
+import Root from './Root/Root.jsx';
+import Home from './components/Home.jsx';
+import Login from './components/Login.jsx';
+import Register from './components/Register.jsx';
+import AddPlant from './components/AddPlant.jsx';
+import MyPlant from './components/MyPlant.jsx';
+import AuthProvider from './AuthProvider.jsx';
+import { ToastContainer } from 'react-toastify';
+import ViewDetails from './components/ViewDetails.jsx';
+import UpdatePlant from './components/UpdatePlant.jsx';
+import PrivateRoute from './Routes/PrivateRoute.jsx';
+import AllPlants from './components/AllPlants.jsx';
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    Component:Root,
+    children:[
+      {
+        index:true,
+        loader:()=> fetch('http://localhost:5000/plants'),
+        Component:Home
+      },
+      {
+          path:'addPlant',
+          element:<PrivateRoute><AddPlant></AddPlant></PrivateRoute>
+      },
+      {
+          path:'myPlant',
+          element:<PrivateRoute><MyPlant></MyPlant></PrivateRoute>
+      },
+      {
+        path:'login',
+        Component:Login
+      }
+      ,
+      {
+        path:'allPlant',
+        loader:()=> fetch('http://localhost:5000/plants'),
+        Component:AllPlants
+      },
+      {
+        path:'viewDetails/:id',
+        Component:ViewDetails
+      },
+      {
+        path:'update/:id',
+        loader:({params})=> fetch(`http://localhost:5000/plants/${params.id}`),
+        Component:UpdatePlant
+      }
+       
+    ]
+  },
+]);
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <AuthProvider>
+      <RouterProvider router={router} />
+    </AuthProvider>
+     <ToastContainer />
+  </StrictMode>,
+)
