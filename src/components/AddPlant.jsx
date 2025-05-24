@@ -37,7 +37,7 @@ const AddPlant = () => {
         
                  <legend className=" text-center mb-5 text-white shadow-2xl py-3 rounded-4xl text-3xl lobster">Add Your Plant</legend>
                  <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Plant Photo URL</label><br/>
-                 <input type="text" className="input text-gray-700 mb-2 w-full" name='photo' placeholder="Photo" /><br/>
+                 <input type="text" className="input text-gray-700 mb-2 bg-white" name='photo' placeholder="Photo" /><br/>
                  <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Plant Name</label><br/>
                  <input type="text" className="input text-gray-700 mb-2 " name='PlantName' autoComplete="off" placeholder="Name" /><br/>
                  <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Category of your Plant</label><br/>
