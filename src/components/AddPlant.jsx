@@ -53,16 +53,16 @@ const AddPlant = () => {
                      <option>Aquatic Plants</option>
                  </select><br/>
                   <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Description of your plant</label><br/>
-                 <input type="text" className="input text-gray-700 mb-2 " name='description' autoComplete="off" placeholder="description" /><br/>
+                 <input type="text" className="input bg-white text-gray-700 mb-2 " name='description' autoComplete="off" placeholder="description" /><br/>
                  <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Care Level</label><br/>
-                 <select defaultValue="Pick your care level" name='care' className="select select-success text-blue-900 text-21px] font-bold" placeholder='select care level' >
+                 <select defaultValue="Pick your care level" name='care' className="select bg-white select-success text-blue-900 text-21px] font-bold" placeholder='select care level' >
                      <option disabled={true}>Care Level</option>
                      <option>Easy</option>
                      <option>Moderate</option>
                      <option>Difficult</option>
                  </select><br/>
                  <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Watering Frequency</label><br/>
-                <select defaultValue="Pick a watering Frequency" name='water' className="select select-success text-blue-900 text-21px] font-bold"  >
+                <select defaultValue="Pick a watering Frequency" name='water' className="select bg-white select-success text-blue-900 text-21px] font-bold"  >
                      <option disabled={true}>Watering Frequency</option>
                      <option>Every days</option>
                      <option>Every 2 days</option>
@@ -74,20 +74,20 @@ const AddPlant = () => {
 
                  </select><br/>
                  <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Last Watered Date</label><br/>
-                 <input type="date" name='last' className="input text-blue-900 text-21px" /><br/>
+                 <input type="date" name='last' className="input bg-white text-blue-900 text-21px" /><br/>
                  <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Next Watering Date</label><br/>
-                 <input type="date" name='next' className="input text-blue-900 text-21px" /><br/>
+                 <input type="date" name='next' className="input bg-white text-blue-900 text-21px" /><br/>
 
 
                  <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Health Status</label><br/>
-                 <input type="text"  className="input text-gray-700 mb-2 " name='health' autoComplete="off" placeholder="Health Status" /><br/>
+                 <input type="text"  className="input bg-white text-gray-700 mb-2 " name='health' autoComplete="off" placeholder="Health Status" /><br/>
                  <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">Email</label><br/>
-                 <input type="email" name='email' className="input text-gray-700 mb-2" autoComplete="off"  placeholder="Email" /><br/>
+                 <input type="email" name='email' className="input bg-white text-gray-700 mb-2" autoComplete="off"  placeholder="Email" /><br/>
 
 
 
                 <label className="label mt-5 md:mt-8 text-white mb-2.5 -tracking-tighter text-[20px] text-shadow-2xs text-shadow-gray-700 chicle">User Name</label><br/>
-                 <input type="text" className="input text-gray-700 mb-2" name='UserName' placeholder="User Name" /><br/>
+                 <input type="text" className="input bg-white text-gray-700 mb-2" name='UserName' placeholder="User Name" /><br/>
 
                  <button id='btn-sign' className="btn text-shadow-2xs text-shadow-gray-700 shadow-2xl bg-purple-500 mt-17 mb-7 text-white chicle font-bold text-[20px] -tracking-tighter  ">Add Plant</button><br/>
         
