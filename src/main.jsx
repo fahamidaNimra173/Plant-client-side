@@ -44,6 +44,11 @@ const router = createBrowserRouter([
       }
       ,
       {
+        path:'register',
+        Component:Register
+      }
+      ,
+      {
         path:'allPlant',
         loader:()=> fetch('http://localhost:5000/plants'),
         Component:AllPlants

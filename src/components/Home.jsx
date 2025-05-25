@@ -18,7 +18,7 @@ const Home = () => {
       const newlySix=plantsData.slice(-6)
       setPlants(newlySix)
     },[])
-    console.log(plant)
+    console.log('this is plant',plant)
 
 
     
@@ -36,7 +36,7 @@ const Home = () => {
     return (
    <>
    <div className='mx-4 mb-8 shadow-2xl shadow-white'>
-         <Swiper
+         <Swiper 
         spaceBetween={30}
         effect={'fade'}
         navigation={true}
@@ -122,7 +122,7 @@ const Home = () => {
       <div><h1 className='text-4xl font-bold text-green-700 text-center mt-20 mb-12'>Freshly Updated Plants</h1></div>
       <div className='grid lg:grid-cols-3 md:grid-cols-2 gap-7 my-9 lg:mx-20 md:mx-10 mx-5'>
            {
-            plant.map(plant=>
+            plant.map(plant=>(
             <div className='flex items-center bg-blue-200 rounded-2xl gap-7 shadow-2xl shadow-black'>
                 <div>
                   <img className='w-52 lg:h-60 h-56 rounded-2xl shadow-2xl shadow-black' src={plant.photo} alt="" />
@@ -138,7 +138,7 @@ const Home = () => {
                   </div>
                   
                 </div>
-            </div>)
+            </div>))
            }          
       </div>
      
@@ -146,6 +146,7 @@ const Home = () => {
      
      
       <Swiper
+      id='swiper'
         effect={'cards'}
         grabCursor={true}
         modules={[EffectCards]}
@@ -198,8 +199,8 @@ const Home = () => {
               </div>
              <div className="collapse collapse-arrow join-item border-base-300 border">
               <input type="radio" name="my-accordion-4" />
-            <div className="collapse-title font-semibold"> I can't find a specific app I'm looking for. What should I do?</div>
-              <div className="collapse-content text-sm">Browse through the categories like Education, Coding, or Health to explore the available apps. If the app isn’t listed, it may not be added yet.</div>
+            <div className="collapse-title font-semibold"> How i can see my added plants?</div>
+              <div className="collapse-content text-sm">if you are loged in then go to my plants section and if noy then login ad go to that section</div>
               </div>
              <div className="collapse collapse-arrow join-item border-base-300 border">
               <input type="radio" name="my-accordion-4" />
@@ -209,8 +210,8 @@ const Home = () => {
               
             <div className="collapse collapse-arrow join-item border-base-300 border">
                <input type="radio" name="my-accordion-4" />
-            <div className="collapse-title font-semibold">How do I update my profile information?</div>
-                <div className="collapse-content text-sm">Go to "Profile" update your name and photo and click on save .</div>
+            <div className="collapse-title font-semibold">How do I update my plant information?</div>
+                <div className="collapse-content text-sm">Go to my plant section update your desired information and click on update .</div>
                 </div>
             </div>
           <div>

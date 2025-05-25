@@ -33,14 +33,14 @@ const ViewDetails = () => {
                             <img className='rounded-3xl shadow-2xl shadow-black mb-20' src={plantInfo.photo} alt="" />
                         </div>
                         <div className='space-y-3'>
-                            <h1 className='text-2xl font-bold text-purple-800 lobster'>Plant Name: {plantInfo.plantName}</h1>
+                            <h1 className='text-2xl font-bold text-purple-800 lobster'>Plant Name: {plantInfo.PlantName}</h1>
                             <h1 className='text-[18px] font-medium text-purple-800'>Plant Category: {plantInfo.category} </h1>
                             <h1 className='text-[18px] font-medium text-black'>The health condition of this plant:<br/> <span className='text-green-700 font-semibold lobster'>{plantInfo.health} </span></h1>
                             <h1 className='text-[22px] font-bold text-pink-700'>{plantInfo.description}</h1>
                             <h1 className='text-[18px] font-medium text-black'>This plant needs {plantInfo.care} care</h1>
                             <div className='flex flex-col lg:justify-between lg:flex-row px-7'>
-                                <h1 className='bg-white md:px-6 px-3 py-2 rounded-2xl md:text-[20px] text-[16px] my-5  font-medium '>Last Watered Date: {plantInfo.name}</h1>
-                                <h1 className='bg-white md:px-6 px-3 py-2 rounded-2xl md:text-[20px] text-[16px] my-5  font-medium '>Next Watering Date:{plantInfo.name}</h1>
+                                <h1 className='bg-white md:px-6 px-3 py-2 rounded-2xl md:text-[20px] text-[16px] my-5  font-medium '>Last Watered Date: {plantInfo.last}</h1>
+                                <h1 className='bg-white md:px-6 px-3 py-2 rounded-2xl md:text-[20px] text-[16px] my-5  font-medium '>Next Watering Date:{plantInfo.next}</h1>
                             </div>
                             
                             
