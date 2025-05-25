@@ -20,10 +20,10 @@ const AllPlants = () => {
   };
 
   return (
-    <div>
-        <h1 className='text-center my-13 font-extrabold text-3xl lobster text-purple-700'>All Plant Are Listed Here</h1>
-      <div className="flex justify-end items-center gap-2 p-2">
-        <label className="text-purple-700 font-bold">Sort by Care Level:</label>
+    <div className='bg-[url(https://i.ibb.co/TMTzd0Hw/top-view-arrangement-green-leaves-with-empty-frame.jpg)] bg-cover  bg-no-repeat'>
+        <h1 className='text-center py-11 font-extrabold text-3xl lobster text-white shadow-md text-shadow-md text-shadow-black shadow-black'>All Plant Are Listed Here</h1>
+      <div className="flex mb-6  justify-end items-center gap-2 p-2">
+        <label className="text-white lg:text-purple-700 lg:text-shadow-none font-bold text-shadow-md text-shadow-black">Sort by Care Level:</label>
         <select
           className="select select-bordered select-sm text-purple-700 font-semibold"
           value={sortBy}
@@ -35,8 +35,8 @@ const AllPlants = () => {
           <option value="Difficult">Difficult</option>
         </select>
       </div>
-      <div className="overflow-x-auto mx-2">
-        <table className="table bg-amber-100">
+      <div className="overflow-x-auto mx-auto px-3">
+        <table className="table bg-amber-100 mb-15 shadow-2xl shadow-black">
           <thead>
             <tr>
               <th className='text-[20px] font-bold text-purple-700'>plant</th>
@@ -68,7 +68,7 @@ const AllPlants = () => {
                 <td>{plant.care}</td>
                 <th className='hidden  md:flex md:flex-col md:gap-3'>
                   <button className="btn btn-ghost btn-xs text-[15px]">{plant.water}</button>
-                  <button className='btn bg-pink-300 text-white font-bold' onClick={() => handleDetails(plant._id)}>View Details</button>
+                  <button className='btn bg-purple-600 text-white font-bold' onClick={() => handleDetails(plant._id)}>View Details</button>
                 </th>
               </tr>
             )}

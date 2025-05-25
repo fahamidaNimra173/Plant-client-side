@@ -22,15 +22,15 @@ const ViewDetails = () => {
             },[])
      console.log(id)
     return (
-        <div className='mx-8 lg:mx-30 my-20 '>
-            <div className='mx-auto text-center'>
-                <h1 className='text-3xl my-11 text-green-700 font-bold rubik-dirt'>Get to Know This Plant</h1>
+        <div className='px-8 lg:px-30 py-20 bg-[url(https://i.ibb.co/C59xwG2s/top-view-collection-leaves-background.jpg)] bg-cover  bg-no-repeat'>
+            <div className='mx-auto  text-center'>
+               
                     {
                 plantDetails.map(plantInfo=>
-                    <div className='lg:px-12 px-3 py-11 bg-pink-200 rounded-2xl'>
-                        
+                    <div className='lg:px-12 px-3 py-11 bg-pink-200 shadow-2xl shadow-black rounded-2xl'>
+                         <h1 className='text-3xl mb-5 text-green-700 font-bold rubik-dirt'>Get to Know This Plant</h1>
                         <div>
-                            <img className='rounded-3xl shadow-2xl shadow-black mb-20' src={plantInfo.photo} alt="" />
+                            <img className='rounded-3xl shadow-2xl shadow-black mb-20 mx-auto w-2/5' src={plantInfo.photo} alt="" />
                         </div>
                         <div className='space-y-3'>
                             <h1 className='text-2xl font-bold text-purple-800 lobster'>Plant Name: {plantInfo.PlantName}</h1>
