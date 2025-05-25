@@ -123,11 +123,11 @@ const Home = () => {
       <div className='grid lg:grid-cols-3 md:grid-cols-2 gap-7 my-9 lg:mx-20 md:mx-10 mx-5'>
            {
             plant.map(plant=>(
-            <div className='flex items-center bg-blue-200 rounded-2xl gap-7 shadow-2xl shadow-black'>
+            <div className='flex sm:flex-row flex-col items-center bg-blue-200 rounded-2xl gap-7 shadow-2xl shadow-black'>
                 <div>
                   <img className='w-52 lg:h-60 h-56 rounded-2xl shadow-2xl shadow-black' src={plant.photo} alt="" />
                 </div>
-                <div className='pr-2'>
+                <div className='px-2'>
                   <h1 className='text-2xl font-bold text-center slackey mt-2.5 text-white text-shadow-md text-shadow-black'>{plant.PlantName}</h1>
                   <h1 className='text-[17px] font-medium text-green-700 eczar'>Category:{plant.category}</h1>
                   <p className='text-[17px] font-medium text-black eczar'>Need to water:{plant.water}</p>
@@ -143,7 +143,7 @@ const Home = () => {
       </div>
      
      
-     
+     <h1  className='text-3xl font-bold lobster text-center text-green-700 mb-7 mt-15'>Helpful Plant Care Tips</h1>
      
       <Swiper
       id='swiper'
@@ -156,35 +156,35 @@ const Home = () => {
         <img className='  shadow-2xl ' src="https://i.ibb.co/nMQscVT5/Screenshot-2025-05-21-191004.png" alt="" />
         <div className='text-center'>
          
-          <p className='text-[15px] font-semibold '>Water only when the topsoil is dry—too much water can lead to root rot, while too little may stunt growth.</p>
+          <p className='sm:text-[15px] text-[13px] font-semibold lg:text-[22px] mt-3 lg:mt-7 lg:px-5  '>Water only when the topsoil is dry—too much water can lead to root rot, while too little may stunt growth.</p>
         </div>
       </div></SwiperSlide>
         <SwiperSlide><div className=''>
         <img className=' shadow-2xl ' src="https://i.ibb.co/nMQscVT5/Screenshot-2025-05-21-191004.png" alt="" />
         <div className='  text-center'>
         
-          <p className='text-[15px] font-semibold '>Place your plant where it gets the right amount of light—some need sun, others prefer shade.</p>
+          <p className='sm:text-[15px] text-[13px] font-semibold lg:text-[22px] mt-3 lg:mt-7 lg:px-5'>Place your plant where it gets the right amount of light—some need sun, others prefer shade.</p>
         </div>
       </div></SwiperSlide>
         <SwiperSlide><div className=''>
         <img className=' shadow-2xl ' src="https://i.ibb.co/nMQscVT5/Screenshot-2025-05-21-191004.png" alt="" />
         <div className='  text-center'>
           
-          <p className='text-[15px] font-semibold '>Wipe dust off the leaves often to help the plant breathe and absorb light better, while reducing pests.</p>
+          <p className='sm:text-[15px] text-[13px] font-semibold lg:text-[22px] mt-3 lg:mt-7 lg:px-5'>Wipe dust off the leaves often to help the plant breathe and absorb light better, while reducing pests.</p>
         </div>
       </div></SwiperSlide>
         <SwiperSlide><div className=''>
         <img className=' shadow-2xl ' src="https://i.ibb.co/nMQscVT5/Screenshot-2025-05-21-191004.png" alt="" />
         <div className='  text-center'>
          
-          <p className='text-[15px] font-semibold '>Use a pot with good drainage and repot when roots outgrow it to give your plant more space and fresh soil.</p>
+          <p className='sm:text-[15px] text-[13px] font-semibold lg:text-[22px] mt-3 lg:mt-7 lg:px-5'>Use a pot with good drainage and repot when roots outgrow it to give your plant more space and fresh soil.</p>
         </div>
       </div></SwiperSlide>
         
       </Swiper>
      
-      <h1 className='text-center rubik-dirt text-4xl text-emerald-900 text-shadow-2xs text-shadow-black shadow-2xl p-3 shadow-amber-50'>FAQ SECTION</h1>
-        <div className='mx-11 my-11 md:grid md:grid-cols-3 flex  flex-col-reverse   grid-rows-3 gap-5 items-center'>
+      <h1 className='text-center rubik-dirt text-4xl text-emerald-900 text-shadow-2xs mt-16 text-shadow-black shadow-2xl p-3 shadow-amber-50'>FAQ SECTION</h1>
+        <div className='mx-11 my-11 md:grid md:grid-cols-3 flex  flex-col-reverse    gap-5 items-center'>
           
           <div className="join join-vertical bg-base-100 md:col-span-2 p-6 rounded-2xl ">
             <div className="collapse collapse-arrow join-item border-base-300 border">
