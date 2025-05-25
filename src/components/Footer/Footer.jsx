@@ -2,7 +2,7 @@ import React from 'react';
 
 const Footer = () => {
     return (
-        <div className="bg-[url('https://i.ibb.co/Y7xdGdm5/3d-rendering-cartoon-cacti-with-friendly-face.jpg')] bg-cover bg-center lg:h-screen  lg:px-26 lg:py-40  md:px-36">
+        <div className="bg-[url('https://i.ibb.co/Y7xdGdm5/3d-rendering-cartoon-cacti-with-friendly-face.jpg')] bg-cover bg-center lg:h-screen  lg:px-26   md:px-36">
               <div className='md:max-w-4xl text-center  border-2 shadow-2xl shadow-white '>
                     <img className='mb-7 mx-auto h-39 bg-green-100 bg-blend-color-burn shadow-2xl shadow-white rounded-b-4xl  ' src="https://i.ibb.co/RThBCYPG/freepik-add-a-small-elegant-flower-on-one-of-the-letters-i-93690.png" alt="" />
                    
