@@ -128,7 +128,7 @@ const Home = () => {
                   <img className='w-52 lg:h-60 h-56 rounded-2xl shadow-2xl shadow-black' src={plant.photo} alt="" />
                 </div>
                 <div className='pr-2'>
-                  <h1 className='text-2xl font-bold text-center slackey mt-2.5 text-white text-shadow-md text-shadow-black'>{plant.plantName}</h1>
+                  <h1 className='text-2xl font-bold text-center slackey mt-2.5 text-white text-shadow-md text-shadow-black'>{plant.PlantName}</h1>
                   <h1 className='text-[17px] font-medium text-green-700 eczar'>Category:{plant.category}</h1>
                   <p className='text-[17px] font-medium text-black eczar'>Need to water:{plant.water}</p>
                   <p className='text-[17px] font-medium text-black eczar'>Plant Condition: <br/><span className='text-green-800 '>{plant.health}</span> </p>
