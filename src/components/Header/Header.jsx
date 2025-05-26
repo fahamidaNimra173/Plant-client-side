@@ -65,7 +65,7 @@ const Header = () => {
     </div>
         
            <DotLottieReact
-            src="/public/Animation - 1747822328200.json"
+            src="/Animation - 1747822328200.json"
             loop
             autoplay
           className=' absolute -z-10 w-20 md:w-28 left-31 md:left-56 lg:left-13 lg:top-19'

@@ -27,7 +27,7 @@ const router = createBrowserRouter([
     children:[
       {
         index:true,
-        loader:()=> fetch('http://localhost:5000/plants'),
+        loader:()=> fetch('https://plant-app-server.vercel.app/plants'),
         Component:Home
       },
       {
@@ -50,7 +50,7 @@ const router = createBrowserRouter([
       ,
       {
         path:'allPlant',
-        loader:()=> fetch('http://localhost:5000/plants'),
+        loader:()=> fetch('https://plant-app-server.vercel.app/plants'),
         Component:AllPlants
       },
       {
@@ -60,7 +60,7 @@ const router = createBrowserRouter([
       },
       {
         path:'update/:id',
-        loader:({params})=> fetch(`http://localhost:5000/plants/${params.id}`),
+        loader:({params})=> fetch(`https://plant-app-server.vercel.app/plants/${params.id}`),
         Component:UpdatePlant
       },
       {

@@ -15,7 +15,7 @@ const MyPlant = () => {
          
 
             if(user && user.email){ 
-                 fetch('http://localhost:5000/plants')
+                 fetch('https://plant-app-server.vercel.app/plants')
                  .then(res=>res.json())
                  .then(data=>{
                     
@@ -50,7 +50,7 @@ const MyPlant = () => {
                             console.log(result.isConfirmed)
                           if (result.isConfirmed) {
                           
-                            fetch(`http://localhost:5000/plants/${id}`,{
+                            fetch(`https://plant-app-server.vercel.app/plants/${id}`,{
                                 method:'DELETE'
                             }).then(res=>res.json()).then(data=>{
                                 if(data.deletedCount){
@@ -91,6 +91,11 @@ const MyPlant = () => {
                       <div className="font-bold text-[28px]">{plant.PlantName}</div>
                       <div className=" opacity-70 text-[15px] font-medium">{plant.category}</div>
                       <p className='text-[20px] font-medium  '>{plant.description}</p>
+                      <h1 className='text-[18px] font-medium text-black'>This plant needs {plant.care} care</h1>
+                            <div className='flex flex-col lg:justify-between lg:flex-row gap-3 px-7'>
+                                <h1 className='bg-white md:px-6 px-3 py-2 rounded-2xl md:text-[20px] text-[16px] my-5  font-medium '>Last Watered Date: {plant.last}</h1>
+                                <h1 className='bg-white md:px-6 px-3 py-2 rounded-2xl md:text-[20px] text-[16px] my-5  font-medium '>Next Watering Date:{plant.next}</h1>
+                            </div>
                     </div>
                   
                   

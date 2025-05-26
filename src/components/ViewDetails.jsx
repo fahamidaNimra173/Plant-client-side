@@ -7,7 +7,7 @@ const ViewDetails = () => {
      const [loading,setLoading]=useState(true)
      useEffect(()=>{
         setLoading(true)
-            fetch('http://localhost:5000/plants').then(res=>res.json()).then(data=>{
+            fetch('https://plant-app-server.vercel.app/plants').then(res=>res.json()).then(data=>{
                 
               const plants = data.filter(plant=>
                 plant._id===id);

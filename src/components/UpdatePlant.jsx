@@ -13,7 +13,7 @@ const UpdatePlant = () => {
         const formData= new FormData(form)
         const UpdatePlantData= Object.fromEntries(formData.entries())
         console.log(UpdatePlantData)
-        fetch(`http://localhost:5000/plants/${plant._id}`,{
+        fetch(`https://plant-app-server.vercel.app/plants/${plant._id}`,{
             method:'PUT',
             headers:{
                 'content-type':"application/json"
