@@ -4,6 +4,7 @@ import { useLoaderData, useNavigate } from 'react-router';
 const AllPlants = () => {
   const plants = useLoaderData();
   const [sortedPlants, setSortedPlants] = useState([]);
+     const [loading,setLoading]=useState(true)
   const [sortBy, setSortBy] = useState("");
   const navigate = useNavigate();
 
@@ -12,12 +13,22 @@ const AllPlants = () => {
     if (sortBy === "Easy" || sortBy === "Moderate" || sortBy === "Difficult") {
       sorted = sorted.filter(plant => plant.care === sortBy);
     }
-    setSortedPlants(sorted);
+     setTimeout(() => {
+     setSortedPlants(sorted);
+    setLoading(false);
+  }, 1000)
+   
   }, [plants, sortBy]);
 
   const handleDetails = (id) => {
     navigate(`/viewDetails/${id}`);
   };
+   if(loading){
+      return ( <div className="flex items-center mx-auto w-1/2 justify-center h-screen ">
+      <div className="animate-spin rounded-full h-16 w-16 border-t-4 border-green-600 border-solid"></div>
+      <p className="ml-4 text-xl  font-semibold text-green-800">Loading...</p>
+    </div>)
+    }
 
   return (
     <div className='bg-[url(https://i.ibb.co/TMTzd0Hw/top-view-arrangement-green-leaves-with-empty-frame.jpg)] bg-cover  bg-no-repeat'>

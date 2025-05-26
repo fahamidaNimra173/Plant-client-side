@@ -25,9 +25,9 @@ Users can log in, add their favorite plants, view details, and receive system fe
 
 ---
 
-purpose
+PURPOSE:
 
-Plantora was built as a user-friendly digital garden assistant where plant lovers can:
+VERDURA was built as a user-friendly digital garden assistant where plant lovers can:
 
 1. Track and manage watering/fertilizing dates.
 2. Monitor plant health and care level.
@@ -40,13 +40,16 @@ Plantora was built as a user-friendly digital garden assistant where plant lover
 
 
 
-## 📁 GitHub Repository
 
-🔗 [GitHub Codebase](https://github.com/programming-hero-web-course1/b11a9-react-authentication-JASVJBBHV/tree/main/src)
-
----
 
 NPM PACKAGES:{react, react router,firebase,mongodb, reat helmet,react tostify,swiper,sewwtalet-2, tailwind, daisyui,}
-github respository: client side:https://github.com/Programming-Hero-Web-Course4/b11a10-client-side-JASVJBBHV
+github respository: 
+client side:https://github.com/Programming-Hero-Web-Course4/b11a10-client-side-JASVJBBHV
+ 
  server side:https://github.com/Programming-Hero-Web-Course4/b11a10-server-side-JASVJBBHV
+
+ live link :
+ client side:
+
+ server side:https://plant-app-server-ka0n1l8ik-jasvjbbhvs-projects.vercel.app/
   

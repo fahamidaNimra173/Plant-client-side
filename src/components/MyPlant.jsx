@@ -5,6 +5,7 @@ import { Link, NavLink} from 'react-router';
 
 const MyPlant = () => {
      const {user,loading}=useContext(AuthContext)
+     
      console.log('gvvhgswghhwg',user)
     //  const navigation=useNavigate()
     //    console.log('user mail',user.email)

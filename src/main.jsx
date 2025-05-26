@@ -55,7 +55,8 @@ const router = createBrowserRouter([
       },
       {
         path:'viewDetails/:id',
-        Component:ViewDetails
+     
+         element:<PrivateRoute><ViewDetails></ViewDetails></PrivateRoute>
       },
       {
         path:'update/:id',

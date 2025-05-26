@@ -1,4 +1,4 @@
-import React, { use, useRef, useState} from 'react';
+import React, { use, useRef} from 'react';
 
 import '../App.css'
 import { NavLink, useLocation, useNavigate } from 'react-router';
@@ -8,13 +8,14 @@ import { GithubAuthProvider, GoogleAuthProvider, sendPasswordResetEmail, signInW
 import { auth } from '../Firebase.init';
 import { toast } from 'react-toastify';
 import { Helmet } from 'react-helmet';
+import Swal from 'sweetalert2';
 
 const Login = () => {
     const emailref=useRef()
     const navigate=useNavigate()
     const location =useLocation()
         const{signInUser}=use(AuthContext)
-        const[errors,setErrors]=useState([])
+        // const[errors,setErrors]=useState([])
         const handleLogIn=e=>{
             e.preventDefault()
             const email=e.target.email.value;
@@ -26,7 +27,15 @@ const Login = () => {
                  toast('Logged in succesfully!');
             }).catch((error)=>{
                 console.log(error)
-                 setErrors(error.message)
+                     Swal.fire({    
+                                    icon: "error",
+                                    title: "Oops...",
+                                    text:'Please give valid email and password!',
+                                    
+                                    draggable: true
+                                        });
+                //  setErrors(error.message)
+
                 return ;
             })
            
@@ -86,7 +95,7 @@ const Login = () => {
                     </div>
 
                 
-                <p className='text-red-500 text-[19px] p-6'>{errors}</p>
+                {/* <p className='text-red-500 text-[19px] p-6'>{errors}</p> */}
                 
                 <button className="btn  text-white chicle font-bold bg-purple-600 text-[20px] -tracking-tighter shadow-2xs mt-4 mb-4">Login</button><br/>
                 <button id='btn-sign' className="btn text-wrap text-shadow-2xs text-shadow-gray-700 shadow-2xl  bg-purple-600 mb-13 text-white chicle font-bold text-[20px] -tracking-tighter  " onClick={handleLoginByGoogle} ><img className='w-6 bg-yellow-50 rounded-full' src="https://i.ibb.co.com/0yympJ9z/pngwing-com.png" alt="" />Log In With Google</button>

@@ -84,13 +84,7 @@ const Header = () => {
           <NavLink  to='/addPlant'> <span className='font-medium '> Add  Plant</span></NavLink>
           <NavLink  to='/myPlant'>  <span className='font-medium '> My Plant</span> </NavLink>
          
-          {
-            !user&&(<>
-          <NavLink  to='/login'>    <span className='font-medium '> LogIn</span></NavLink>
-          <NavLink  to='/register'> <span className='font-medium '> Register</span></NavLink>
-          </>)
-            
-          }
+         
 
 
             
@@ -99,8 +93,18 @@ const Header = () => {
   </div>
   <div className=" navbar-end">
 
-
-
+            <div className='space-x-2 hidden lg:block overpass'>
+                  {
+                   !user&&(<>
+                   <button className='btn rounded-none font-bold bg-green-700 text-white'><NavLink  to='/login'>    <span className='font-medium '> LogIn</span></NavLink></button>
+                   <button className='btn rounded-none font-bold bg-green-700 text-white'><NavLink  to='/register'> <span className='font-medium '> Register</span></NavLink></button>
+                    
+                    
+                    </>)
+            
+          }
+            </div>
+           
 
             {
                user&& (

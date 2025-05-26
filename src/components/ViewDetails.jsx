@@ -4,7 +4,9 @@ import { useParams } from 'react-router';
 const ViewDetails = () => {
      const {id}=useParams()
      const[plantDetails,setPlantDetails]=useState([])
+     const [loading,setLoading]=useState(true)
      useEffect(()=>{
+        setLoading(true)
             fetch('http://localhost:5000/plants').then(res=>res.json()).then(data=>{
                 
               const plants = data.filter(plant=>
@@ -12,7 +14,7 @@ const ViewDetails = () => {
                 setPlantDetails(plants)
                  console.log(plants)
               
-               
+               setLoading(false)
             //  setInfo(appData)
             
                 },
@@ -21,6 +23,12 @@ const ViewDetails = () => {
           
             },[])
      console.log(id)
+        if(loading){
+      return ( <div className="flex items-center mx-auto w-1/2 justify-center h-screen ">
+      <div className="animate-spin rounded-full h-16 w-16 border-t-4 border-green-600 border-solid"></div>
+      <p className="ml-4 text-xl  font-semibold text-green-800">Loading...</p>
+    </div>)
+    }
     return (
         <div className='px-8 lg:px-30 py-20 bg-[url(https://i.ibb.co/C59xwG2s/top-view-collection-leaves-background.jpg)] bg-cover  bg-no-repeat'>
             <div className='mx-auto  text-center'>
