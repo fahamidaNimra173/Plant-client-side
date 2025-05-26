@@ -51,5 +51,4 @@ client side:https://github.com/Programming-Hero-Web-Course4/b11a10-client-side-J
  live link :
  client side:https://plant-clint-site.firebaseapp.com/
 
- server side:https://plant-app-server-ka0n1l8ik-jasvjbbhvs-projects.vercel.app/
-  
+ server side:https://plant-app-server.vercel.app/
